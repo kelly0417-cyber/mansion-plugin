@@ -1,0 +1,17 @@
+name: MansionPlugin
+version: 1.0.0
+main: com.mansion.MansionPlugin
+api-version: '1.21'
+author: Claude
+description: Generates a stylish multi-floor mansion.
+commands:
+  buildmansion:
+    description: Builds the mansion at your current location (or given coords).
+    usage: /buildmansion [x] [y] [z]
+    permission: mansion.build
+  cancelmansion:
+    description: Cancels an in-progress mansion build.
+    permission: mansion.build
+permissions:
+  mansion.build:
+    default: op
